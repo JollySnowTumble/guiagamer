@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Genera GuíaGamer (guiagamer.netlify.app) en public/.
+"""Genera GuíaGamer (guiagamer-mx.netlify.app) en public/.
 Uso: python3 build/gen.py   (Netlify lo ejecuta en cada deploy)."""
-import html, json, re, shutil, sys, pathlib, urllib.request
+import html, json, os, re, shutil, sys, pathlib, urllib.request
 from email.utils import format_datetime
 from datetime import datetime, timezone
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from content import CATS, ARTICULOS, MAIN
 
-SITE = "https://guiagamer.netlify.app"
+SITE = os.environ.get("URL", "https://guiagamer-mx.netlify.app").rstrip("/")
 NOMBRE = "GuíaGamer"
 SUB = "Juegos gratis explicados"
 FECHA = "2026-12-15"
