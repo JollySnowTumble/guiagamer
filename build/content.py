@@ -3,7 +3,8 @@
 Cada artículo: datos comprobados con las fuentes de 'fuentes'.
 Campos opcionales: 'fecha' (AAAA-MM-DD, fecha de publicación; si falta se usa la del sitio),
 'seo_title' (<title> distinto del H1), 'facts' (lista de (dato, valor) para la ficha),
-'antojo' (texto del recuadro "Jugar") y 'botones' (lista de (texto, url)).
+'antojo' (texto del recuadro "Jugar"), 'botones' (lista de (texto, url)) y 'donde'
+(título de la sección de enlaces para jugar).
 El primer elemento de ARTICULOS es el más reciente; 'tendencia': 1 sale como destacado."""
 
 MAIN = "https://jajagaming.com"
@@ -21,9 +22,81 @@ CATS = [
 
 ARTICULOS = [
 {
+"slug": "pinata-navidena-como-se-juega-posadas",
+"fecha": "2026-12-16",
+"cat": "navidad", "tendencia": 1, "juego": "jolly-snow-tumble", "tint": "#0f6a4f",
+"seo_title": "Cómo se juega la piñata navideña en las posadas",
+"titulo": "Cómo se juega la piñata navideña: reglas y origen",
+"corto": "Piñata",
+"desc": "Aprende cómo se juega la piñata en las posadas: turnos, reglas de seguridad para romperla sin accidentes, significado de los 7 picos y su origen.",
+"plataforma": "En persona, en las posadas",
+"creador": "Tradición mexicana (Acolman, siglo XVI)",
+"facts": [
+    ("Tradición", "Piñata navideña de las posadas"),
+    ("Cuándo", "Posadas, del 16 al 24 de diciembre"),
+    ("Jugadores", "En grupo, por turnos"),
+    ("Origen en México", "Acolman, Estado de México (siglo XVI)"),
+],
+"antojo": "<b>¿Ya rompiste la piñata?</b> Sigue la fiesta en casa con juegos navideños gratis en JaJaGaming, al instante en el navegador.",
+"botones": [
+    ("▶ Santa War 3D", MAIN + "/es/juegos/santa-war/"),
+    ("▶ Tropiezos en la Nieve", MAIN + "/es/juegos/jolly-snow-tumble/"),
+],
+"donde": "¿Dónde jugar juegos navideños en línea?",
+"jugar": [
+    ("Santa War 3D en JaJaGaming", MAIN + "/es/juegos/santa-war/"),
+    ("Papá Noel: Tropiezos en la Nieve en JaJaGaming", MAIN + "/es/juegos/jolly-snow-tumble/"),
+],
+"cuerpo": """
+<p>Saber <strong>cómo se juega la piñata</strong> ayuda a que el momento central de las posadas fluya con orden y sin golpes innecesarios. En México, romper la piñata es una actividad presencial y comunitaria que reúne a niños, jóvenes y adultos en patios, calles cerradas o jardines durante diciembre. En esta guía práctica de GuíaGamer reunimos el paso a paso para organizarla, las medidas básicas de seguridad, el simbolismo que la tradición atribuye a sus siete picos y el origen documentado de esta costumbre en las posadas mexicanas.</p>
+<h2 id="que-es">¿Qué es la piñata navideña?</h2>
+<p>La piñata navideña tradicional es una figura hueca —originalmente hecha sobre una olla de barro recubierta con papel de china de colores— que se cuelga de una cuerda para golpearla con un palo hasta quebrarla y liberar su relleno. Aunque existen diseños clásicos en forma de flores, barcos y todo tipo de figuras en las reuniones actuales, la silueta característica de las posadas es la <strong>estrella de siete picos</strong>.</p>
+<p>En diciembre suele rellenarse con dulces, cacahuates y frutas de temporada propias del invierno en México: tejocotes, jícamas, limas, cañas de azúcar, mandarinas y naranjas. Cuando se rompe, quienes rodean el círculo se acercan a recoger lo que cae para compartirlo.</p>
+<h2 id="paso-a-paso">Cómo se juega la piñata paso a paso</h2>
+<p>Si te toca coordinar la dinámica en una reunión familiar o vecinal, tener claro cómo se juega la piñata permite que todos participen sin amontonarse:</p>
+<ol>
+<li><strong>Cuelga la piñata:</strong> pasa una cuerda resistente por un gancho, viga o rama firme y deja un extremo largo para subirla y bajarla desde una distancia segura.</li>
+<li><strong>Organiza los turnos:</strong> arma una fila desde antes de empezar. Lo habitual es comenzar con los más chicos y seguir por edades para que nadie se quede sin pasar antes de que se quiebre.</li>
+<li><strong>Coloca la venda y da las vueltas:</strong> cubre los ojos del participante con un pañuelo o paliacate y dale unas cuantas vueltas suaves para desorientarlo un poco. Con niños muy pequeños, muchas familias prefieren dejarlos sin venda.</li>
+<li><strong>Entrega el palo e inicia el canto:</strong> pasa un palo de madera liso y manejable. Mientras intenta golpearla, el grupo entona el canto tradicional de “Dale, dale, dale”, que marca de forma natural la duración de cada turno.</li>
+<li><strong>Mueve la cuerda según la edad:</strong> la persona a cargo de la cuerda jala y suelta para subir y bajar la piñata. Con niños pequeños conviene mantenerla baja y casi quieta; con jóvenes y adultos se mueve más para sumar reto.</li>
+<li><strong>Recoge el relleno:</strong> al romperse la piñata, los invitados esperan a que el jugador baje el palo antes de acercarse por los dulces y las frutas.</li>
+</ol>
+<h2 id="seguridad">Reglas para romper la piñata sin accidentes</h2>
+<p>Aplicar unas cuantas reglas para romper la piñata previene golpes con el palo y caídas, sobre todo cuando el espacio es reducido:</p>
+<ul>
+<li><strong>Respeta la distancia:</strong> marca un círculo amplio alrededor de quien tiene el turno. Todos —incluidos quienes graban con el celular— deben mantenerse fuera del alcance del palo.</li>
+<li><strong>Despeja el espacio:</strong> cuelga la piñata lejos de ventanas, focos, cables, muebles, macetas o escalones con los que el jugador vendado pueda tropezar o chocar.</li>
+<li><strong>Cuida a los niños pequeños:</strong> dales los primeros turnos, ajusta la altura sin tirones bruscos y vigila que no corran por un dulce suelto mientras otro participante sigue golpeando.</li>
+<li><strong>Designa a un adulto a cargo:</strong> conviene que al menos un adulto coordine la fila, entregue y recoja el palo entre turnos y dé la señal antes de que el grupo se agache por el relleno. Si la piñata es de barro, revisa que no queden pedazos filosos entre la fruta y los dulces.</li>
+</ul>
+<h2 id="siete-picos">Piñata de 7 picos: significado según la tradición</h2>
+<p>Aunque hoy las posadas son sobre todo una reunión de convivencia, la piñata navideña tradicional conserva una lectura simbólica muy extendida. Según la tradición, cada parte de la estrella y de la dinámica representa un valor o una enseñanza moral:</p>
+<ul>
+<li><strong>Los siete picos:</strong> se asocian con los siete pecados capitales.</li>
+<li><strong>La olla de barro y el papel de china:</strong> el revestimiento colorido suele interpretarse como los placeres superfluos y llamativos.</li>
+<li><strong>Los ojos vendados:</strong> aluden a que la fe es ciega frente a las tentaciones.</li>
+<li><strong>El palo:</strong> simboliza la virtud con la que se combate y se destruye el mal.</li>
+<li><strong>Los dulces y las frutas:</strong> lo que cae al quebrarla representa las bendiciones y las riquezas del reino de los cielos para quienes participan.</li>
+</ul>
+<h2 id="origen">¿De dónde viene la piñata en las posadas?</h2>
+<p>De acuerdo con el Instituto Nacional de Antropología e Historia (INAH), la piñata tiene raíces en Asia y Europa, pero en México se popularizó hace más de cuatro siglos en <strong>Acolman, Estado de México</strong>, localidad reconocida como la cuna de las piñatas.</p>
+<p>El origen de la piñata en las posadas se ubica en la segunda mitad del siglo XVI. Según el Servicio de Información Agroalimentaria y Pesquera (SIAP) de la Secretaría de Agricultura, en 1586 los frailes agustinos del ex convento de San Agustín Acolman —y se atribuye la gestión a Fray Diego de Soria, prior del convento— recibieron autorización del papa Sixto V para celebrar las misas de aguinaldo durante los nueve días previos a la Navidad. Esas ceremonias se hacían en los atrios con lecturas bíblicas, villancicos y representaciones al aire libre del nacimiento de Jesús, y al terminar se repartían frutas y dulces.</p>
+<p>Con el tiempo, las misas de aguinaldo evolucionaron hacia las posadas, celebradas del 16 al 24 de diciembre para representar el peregrinaje de María y José antes del nacimiento de Jesús. Según especialistas citados por el SIAP, su arraigo en México se vinculó con la coincidencia de fechas con el Panquetzaliztli, festividad mexica del solsticio de invierno dedicada al nacimiento de Huitzilopochtli, que se festejaba en las casas. Progresivamente, las posadas pasaron de los atrios a los hogares particulares e integraron la piñata en la celebración.</p>
+<h2 id="juegos-en-linea">Después de la posada: juegos navideños en línea</h2>
+<p>Si después de la posada todavía tienes ganas de pasar un rato relajado en casa, también hay opciones de juegos online con temática navideña para abrir en el navegador. <a href="https://jajagaming.com/es/juegos/santa-war/">Santa War 3D</a> es un juego de acción arcade en 3D en el que guías a Santa por puentes. <a href="https://jajagaming.com/es/juegos/jolly-snow-tumble/">Papá Noel: Tropiezos en la Nieve</a> es un título de plataformas 2D donde repartes regalos y rescatas a los 9 renos, y puedes revisar sus controles y consejos en nuestra guía con <a href="/articulo/juegos-navidenos-gratis-santa/">más juegos navideños gratis</a>.</p>
+""",
+"fuentes": [
+    ("INAH – Acolman: cuatro siglos de posadas y tradicionales piñatas", "https://www.inah.gob.mx/foto-del-dia/acolman-cuatro-siglos-de-posadas-y-tradicionales-pinatas"),
+    ("Secretaría de Agricultura y Desarrollo Rural (Gobierno de México) – Las piñatas, colorida tradición", "https://www.gob.mx/agricultura/articulos/las-pinatas-colorida-tradicion-230040?idiom=es"),
+    ("SIAP (Gobierno de México) – La piñata, símbolo de la cultura mexicana", "https://www.gob.mx/agricultura%7Cdgsiap/es/articulos/la-pinata-simbolo-de-la-cultura-mexicana"),
+    ("SIAP (Gobierno de México) – Origen y tradición de las posadas en México", "https://www.gob.mx/agricultura%7Cdgsiap/articulos/dale-dale-dale-no-pierdas-el-tino"),
+],
+},
+{
 "slug": "juegos-navidenos-gratis-santa",
 "fecha": "2026-12-16",
-"cat": "navidad", "tendencia": 1, "juego": "santa-war", "tint": "#b3261e",
+"cat": "navidad", "tendencia": 2, "juego": "santa-war", "tint": "#b3261e",
 "seo_title": "Juegos navideños gratis para jugar en el navegador",
 "titulo": "Juegos navideños gratis: 2 juegos de Santa para jugar en línea",
 "corto": "Juegos navideños",
@@ -104,7 +177,7 @@ ARTICULOS = [
 },
 {
 "slug": "buscaminas-reglas-historia-trucos",
-"cat": "rompecabezas", "tendencia": 2, "juego": "minesweeper", "tint": "#2e7d32",
+"cat": "rompecabezas", "tendencia": 3, "juego": "minesweeper", "tint": "#2e7d32",
 "titulo": "Buscaminas: cómo leer los números y por qué llegó a todas las PC con Windows",
 "corto": "Buscaminas",
 "desc": "Aprende a jugar buscaminas: qué significan los números, cómo marcar minas y de dónde salió el juego que traían las computadoras con Windows.",
@@ -151,7 +224,7 @@ ARTICULOS = [
 },
 {
 "slug": "domino-reglas-mexico-historia",
-"cat": "juegos-de-mesa", "tendencia": 3, "juego": "dominoes", "tint": "#2e6b5e",
+"cat": "juegos-de-mesa", "tendencia": 4, "juego": "dominoes", "tint": "#2e6b5e",
 "titulo": "Dominó: reglas para jugar como en México, de las mulas al tranque",
 "corto": "Dominó",
 "desc": "Las reglas del dominó doble seis como se juega en México: cuántas fichas reparten, qué son las mulas, cuándo hay tranque y de dónde viene el juego.",
@@ -199,7 +272,7 @@ ARTICULOS = [
 },
 {
 "slug": "solitario-klondike-reglas-trucos",
-"cat": "cartas", "tendencia": 4, "juego": "solitaire", "tint": "#2f5d9e",
+"cat": "cartas", "tendencia": 5, "juego": "solitaire", "tint": "#2f5d9e",
 "titulo": "Solitario clásico: reglas del Klondike y el truco del becario de Microsoft",
 "corto": "Solitario",
 "desc": "Reglas del solitario Klondike, la diferencia entre robar 1 y robar 3 cartas, trucos para ganar más y la historia del solitario que venía en Windows.",
@@ -245,7 +318,7 @@ ARTICULOS = [
 },
 {
 "slug": "parchis-reglas-origen-pachisi",
-"cat": "juegos-de-mesa", "tendencia": 5, "juego": "parchis", "tint": "#3d6fb0",
+"cat": "juegos-de-mesa", "tendencia": 6, "juego": "parchis", "tint": "#3d6fb0",
 "titulo": "Parchís: reglas para comer, hacer barrera y llegar a la meta",
 "corto": "Parchís",
 "desc": "Cómo se juega al parchís: cuándo sale una ficha, cómo se come, qué es una barrera, qué pasa con tres seises seguidos y su origen en el pachisi de la India.",
@@ -299,7 +372,7 @@ ARTICULOS = [
 },
 {
 "slug": "gato-tres-en-linea-estrategia",
-"cat": "juegos-de-mesa", "tendencia": 6, "juego": "tic-tac-toe", "tint": "#1e5bd8",
+"cat": "juegos-de-mesa", "tendencia": 7, "juego": "tic-tac-toe", "tint": "#1e5bd8",
 "titulo": "El gato (tres en línea): cómo no perder nunca y su versión gigante",
 "corto": "Gato",
 "desc": "Estrategia para el juego del gato o tres en línea: por qué termina en empate si nadie se equivoca, cómo ganar y cómo es el gato gigante de 9 tableros.",
@@ -347,7 +420,7 @@ ARTICULOS = [
 },
 {
 "slug": "sudoku-reglas-trucos-historia",
-"cat": "rompecabezas", "tendencia": 7, "juego": "sudoku", "tint": "#0e6e6a",
+"cat": "rompecabezas", "tendencia": 8, "juego": "sudoku", "tint": "#0e6e6a",
 "titulo": "Sudoku: reglas, trucos para resolverlo y su viaje de Estados Unidos a Japón",
 "corto": "Sudoku",
 "desc": "Las reglas del sudoku, trucos para no atorarte y la historia de cómo un arquitecto de Indiana y un juez de Hong Kong lo hicieron famoso en todo el mundo.",
