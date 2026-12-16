@@ -212,6 +212,7 @@ def build():
         facts = a.get("facts") or [("Juego", a["corto"]), ("Plataforma", a["plataforma"]), ("Creador", a["creador"])]
         facts_html = "".join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in facts)
         antojo = a.get("antojo") or f'<b>¿Se te antojó una partida de {e(a["corto"].lower())}?</b> Juégalo gratis en JaJaGaming, al instante en el navegador y sin descargas.'
+        donde = a.get("donde") or f'¿Dónde jugar {a["corto"].lower()} gratis?'
         botones = a.get("botones") or [("▶ Jugar ahora", a["jugar"][0][1])]
         botones_html = '<span class="btns">' + "".join(f'<a class="btn" href="{u}">{e(n)}</a>' for n, u in botones) + "</span>"
         rel = [x for x in ARTICULOS if x is not a and x["cat"] == a["cat"]] + [x for x in ARTICULOS if x is not a and x["cat"] != a["cat"]]
@@ -224,9 +225,9 @@ def build():
 {portada(a, "pic cover", False)}
 <dl class="facts">{facts_html}<div><dt>Datos revisados</dt><dd>{fa}</dd></div></dl>
 <aside class="play"><p>{antojo}</p>{botones_html}</aside>
-<details class="toc" open><summary>Contenido</summary><ol>{t}<li><a href="#donde-jugar">¿Dónde jugar {e(a["corto"].lower())} gratis?</a></li><li><a href="#fuentes">Fuentes</a></li></ol></details>
+<details class="toc" open><summary>Contenido</summary><ol>{t}<li><a href="#donde-jugar">{e(donde)}</a></li><li><a href="#fuentes">Fuentes</a></li></ol></details>
 <div class="prose">{a["cuerpo"]}
-<h2 id="donde-jugar">¿Dónde jugar {e(a["corto"].lower())} gratis?</h2><ul>{jugar}</ul>
+<h2 id="donde-jugar">{e(donde)}</h2><ul>{jugar}</ul>
 <h2 id="fuentes">Fuentes</h2><p class="small">Revisadas el {fa}. ¿Algo no está bien? <a href="/contacto/">Avísanos</a>.</p><ol class="fuentes">{fuentes}</ol>
 </div>
 <section class="sec"><h2>Sigue leyendo</h2><div class="grid three">{"".join(card(x) for x in rel[:3])}</div></section>
