@@ -17,6 +17,21 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
 e = html.escape
 CATNOMBRE = {c["slug"]: c["nombre"] for c in CATS}
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+         "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def fecha(a):
+    """Fecha ISO del artículo (campo opcional 'fecha'; si falta, la del sitio)."""
+    return a.get("fecha", FECHA)
+
+
+def fecha_es(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} de {MESES[m - 1]} de {y}"
+
+
+ULTIMA = max([FECHA] + [a.get("fecha", FECHA) for a in ARTICULOS])
 RED = [("JaJaGaming.com", MAIN + "/es/")]
 
 
@@ -113,7 +128,7 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False, og=None):
 
 def card(a):
     return (f'<a class="card" href="/articulo/{a["slug"]}/">{portada(a)}'
-            f'<div class="cbody"><div class="chips">{chips(a)}<span class="date">{FECHA_ES}</span></div>'
+            f'<div class="cbody"><div class="chips">{chips(a)}<span class="date">{fecha_es(fecha(a))}</span></div>'
             f'<h3>{e(a["titulo"])}</h3><p>{e(a["desc"])}</p></div></a>')
 
 
@@ -142,7 +157,9 @@ def build():
     for a in ARTICULOS:
         fetch(f"{MAIN}/assets/thumbs/{a['juego']}.webp", OUT / "img" / f"{a['juego']}.webp")
     fetch(f"{MAIN}/assets/brand/icon.svg", OUT / "img" / "jajagaming.svg")
-    (OUT / "css" / "tints.css").write_text("".join(f".t-{a['juego']}{{--t:{a['tint']}}}\n" for a in ARTICULOS), encoding="utf-8")
+    (OUT / "css" / "tints.css").write_text("".join(f".t-{a['juego']}{{--t:{a['tint']}}}\n" for a in ARTICULOS) +
+        "".join(f".c-{c['slug']}{{background:{c['chip'][0]};color:{c['chip'][1]}}}\n" for c in CATS if c.get("chip")) +
+        ".play .btns{display:flex;flex-wrap:wrap;gap:8px;flex-shrink:0}\n", encoding="utf-8")
 
     org = {"@type": "Organization", "name": NOMBRE, "url": SITE + "/", "logo": SITE + "/img/logo.svg"}
     catcards = "".join(f'<a class="cat" href="/categoria/{c["slug"]}/"><b>{e(c["nombre"])}</b><span>{e(c["intro"])}</span></a>' for c in CATS)
@@ -160,7 +177,7 @@ def build():
 <div class="wrap">
 <section class="sec"><h2>Destacado de la semana</h2>
 <a class="feat" href="/articulo/{top["slug"]}/">{portada(top, "pic big", False)}
-<div><div class="chips">{chips(top)}<span class="date">{FECHA_ES}</span></div><h3>{e(top["titulo"])}</h3><p>{e(top["desc"])}</p></div></a></section>
+<div><div class="chips">{chips(top)}<span class="date">{fecha_es(fecha(top))}</span></div><h3>{e(top["titulo"])}</h3><p>{e(top["desc"])}</p></div></a></section>
 <section class="sec"><div class="sh"><h2>Artículos recientes</h2><a href="/articulos/">Ver todos →</a></div>
 <div class="grid">{"".join(card(a) for a in ARTICULOS if a is not top)}</div></section>
 <section class="sec"><div class="sh"><h2>Juegos en tendencia</h2><a href="/tendencias/">Ver más →</a></div>{lista_tendencias(5)}</section>
@@ -191,32 +208,38 @@ def build():
         t = "".join(f'<li><a href="#{h}">{re.sub("<[^>]+>", "", n)}</a></li>' for h, n in indice(a["cuerpo"]))
         jugar = "".join(f'<li><a href="{u}">{e(n)}</a></li>' for n, u in a["jugar"])
         fuentes = "".join(f'<li><a href="{u}" rel="nofollow noopener">{e(n)}</a></li>' for n, u in a["fuentes"])
+        fa = fecha_es(fecha(a))
+        facts = a.get("facts") or [("Juego", a["corto"]), ("Plataforma", a["plataforma"]), ("Creador", a["creador"])]
+        facts_html = "".join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k, v in facts)
+        antojo = a.get("antojo") or f'<b>¿Se te antojó una partida de {e(a["corto"].lower())}?</b> Juégalo gratis en JaJaGaming, al instante en el navegador y sin descargas.'
+        botones = a.get("botones") or [("▶ Jugar ahora", a["jugar"][0][1])]
+        botones_html = '<span class="btns">' + "".join(f'<a class="btn" href="{u}">{e(n)}</a>' for n, u in botones) + "</span>"
         rel = [x for x in ARTICULOS if x is not a and x["cat"] == a["cat"]] + [x for x in ARTICULOS if x is not a and x["cat"] != a["cat"]]
         body = f'''<article class="wrap narrow art">
 <nav class="crumb"><a href="/">Inicio</a> › <a href="/categoria/{a["cat"]}/">{e(CATNOMBRE[a["cat"]])}</a> › {e(a["corto"])}</nav>
 <div class="chips">{chips(a)}</div>
 <h1>{e(a["titulo"])}</h1>
 <p class="lead">{e(a["desc"])}</p>
-<p class="meta">Por la redacción de {NOMBRE} · Publicado el {FECHA_ES} · {minutos(a)} min de lectura</p>
+<p class="meta">Por la redacción de {NOMBRE} · Publicado el {fa} · {minutos(a)} min de lectura</p>
 {portada(a, "pic cover", False)}
-<dl class="facts"><div><dt>Juego</dt><dd>{e(a["corto"])}</dd></div><div><dt>Plataforma</dt><dd>{e(a["plataforma"])}</dd></div><div><dt>Creador</dt><dd>{e(a["creador"])}</dd></div><div><dt>Datos revisados</dt><dd>{FECHA_ES}</dd></div></dl>
-<aside class="play"><p><b>¿Se te antojó una partida de {e(a["corto"].lower())}?</b> Juégalo gratis en JaJaGaming, al instante en el navegador y sin descargas.</p><a class="btn" href="{a["jugar"][0][1]}">▶ Jugar ahora</a></aside>
+<dl class="facts">{facts_html}<div><dt>Datos revisados</dt><dd>{fa}</dd></div></dl>
+<aside class="play"><p>{antojo}</p>{botones_html}</aside>
 <details class="toc" open><summary>Contenido</summary><ol>{t}<li><a href="#donde-jugar">¿Dónde jugar {e(a["corto"].lower())} gratis?</a></li><li><a href="#fuentes">Fuentes</a></li></ol></details>
 <div class="prose">{a["cuerpo"]}
 <h2 id="donde-jugar">¿Dónde jugar {e(a["corto"].lower())} gratis?</h2><ul>{jugar}</ul>
-<h2 id="fuentes">Fuentes</h2><p class="small">Revisadas el {FECHA_ES}. ¿Algo no está bien? <a href="/contacto/">Avísanos</a>.</p><ol class="fuentes">{fuentes}</ol>
+<h2 id="fuentes">Fuentes</h2><p class="small">Revisadas el {fa}. ¿Algo no está bien? <a href="/contacto/">Avísanos</a>.</p><ol class="fuentes">{fuentes}</ol>
 </div>
 <section class="sec"><h2>Sigue leyendo</h2><div class="grid three">{"".join(card(x) for x in rel[:3])}</div></section>
 </article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titulo"], "description": a["desc"],
-               "image": SITE + f"/img/{a['juego']}.webp", "datePublished": FECHA, "dateModified": FECHA, "inLanguage": "es-MX",
+               "image": SITE + f"/img/{a['juego']}.webp", "datePublished": fecha(a), "dateModified": fecha(a), "inLanguage": "es-MX",
                "author": {"@type": "Organization", "name": f"Redacción {NOMBRE}", "url": SITE + "/nosotros/"}, "publisher": org,
                "mainEntityOfPage": SITE + f"/articulo/{a['slug']}/", "citation": [u for _, u in a["fuentes"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
                   {"@type": "ListItem", "position": 2, "name": CATNOMBRE[a["cat"]], "item": SITE + f"/categoria/{a['cat']}/"},
                   {"@type": "ListItem", "position": 3, "name": a["corto"], "item": SITE + f"/articulo/{a['slug']}/"}]}]
-        page(f"/articulo/{a['slug']}/", a["titulo"], a["desc"], body, "/articulos/", ld, og=f"/img/{a['juego']}.webp")
+        page(f"/articulo/{a['slug']}/", a.get("seo_title") or a["titulo"], a["desc"], body, "/articulos/", ld, og=f"/img/{a['juego']}.webp")
 
     idx = [{"t": a["titulo"], "k": a["corto"], "d": a["desc"], "c": CATNOMBRE[a["cat"]], "u": f"/articulo/{a['slug']}/",
             "x": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", a["cuerpo"]))[:1500]} for a in ARTICULOS]
@@ -247,10 +270,14 @@ def build():
 
     paths = ["/", "/articulos/", "/tendencias/", "/categoria/"] + [f"/categoria/{c['slug']}/" for c in CATS] + \
             [f"/articulo/{a['slug']}/" for a in ARTICULOS] + ["/nosotros/", "/contacto/", "/privacidad/"]
+    LASTMOD = {f"/articulo/{a['slug']}/": fecha(a) for a in ARTICULOS}
+    LASTMOD.update({p: FECHA for p in ("/nosotros/", "/contacto/", "/privacidad/")})
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{FECHA}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
-    pub = format_datetime(datetime(2026, 12, 15, 9, 0, tzinfo=timezone.utc))
-    items = "".join(f"<item><title>{e(a['titulo'])}</title><link>{SITE}/articulo/{a['slug']}/</link><guid>{SITE}/articulo/{a['slug']}/</guid><pubDate>{pub}</pubDate><description>{e(a['desc'])}</description></item>" for a in ARTICULOS)
+        "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{LASTMOD.get(p, ULTIMA)}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
+    def pub(a):
+        y, m, d = (int(x) for x in fecha(a).split("-"))
+        return format_datetime(datetime(y, m, d, 9, 0, tzinfo=timezone.utc))
+    items = "".join(f"<item><title>{e(a['titulo'])}</title><link>{SITE}/articulo/{a['slug']}/</link><guid>{SITE}/articulo/{a['slug']}/</guid><pubDate>{pub(a)}</pubDate><description>{e(a['desc'])}</description></item>" for a in ARTICULOS)
     (OUT / "rss.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NOMBRE}</title><link>{SITE}/</link><description>{SUB}</description><language>es-mx</language>{items}</channel></rss>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /buscar/?\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     print("OK:", len(paths), "páginas en el sitemap,", len(ARTICULOS), "artículos")
