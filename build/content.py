@@ -1,6 +1,10 @@
 # -*- coding: utf-8 -*-
 """Contenido de GuíaGamer: categorías y artículos (español de México).
-Cada artículo: datos comprobados con las fuentes de 'fuentes'."""
+Cada artículo: datos comprobados con las fuentes de 'fuentes'.
+Campos opcionales: 'fecha' (AAAA-MM-DD, fecha de publicación; si falta se usa la del sitio),
+'seo_title' (<title> distinto del H1), 'facts' (lista de (dato, valor) para la ficha),
+'antojo' (texto del recuadro "Jugar") y 'botones' (lista de (texto, url)).
+El primer elemento de ARTICULOS es el más reciente; 'tendencia': 1 sale como destacado."""
 
 MAIN = "https://jajagaming.com"
 
@@ -11,12 +15,96 @@ CATS = [
      "intro": "Dominó, parchís, gato y los clásicos de toda la vida, ahora en la pantalla."},
     {"slug": "cartas", "nombre": "Cartas",
      "intro": "Solitarios y juegos de cartas que se juegan en un ratito."},
+    {"slug": "navidad", "nombre": "Juegos de Navidad", "chip": ("#fde4e1", "#a3221a"),
+     "intro": "Juegos navideños gratis con Santa, renos y nieve para jugar en el navegador."},
 ]
 
 ARTICULOS = [
 {
+"slug": "juegos-navidenos-gratis-santa",
+"fecha": "2026-12-16",
+"cat": "navidad", "tendencia": 1, "juego": "santa-war", "tint": "#b3261e",
+"seo_title": "Juegos navideños gratis para jugar en el navegador",
+"titulo": "Juegos navideños gratis: 2 juegos de Santa para jugar en línea",
+"corto": "Juegos navideños",
+"desc": "Prueba 2 juegos navideños gratis en el navegador: acción 3D en Santa War 3D y acertijos 2D en Papá Noel: Tropiezos en la Nieve. Guía y controles.",
+"plataforma": "Navegador en celular, tableta y PC",
+"creador": "JaJaGaming",
+"facts": [
+    ("Juegos", "Santa War 3D y Papá Noel: Tropiezos en la Nieve"),
+    ("Plataforma", "Navegador en celular, tableta y PC"),
+    ("Desarrollador", "JaJaGaming"),
+    ("Edad", "13+"),
+],
+"antojo": "<b>¿Se te antojó jugar con Santa?</b> Los dos juegos son gratis en JaJaGaming, al instante en el navegador y sin descargas.",
+"botones": [
+    ("▶ Santa War 3D", MAIN + "/es/juegos/santa-war/"),
+    ("▶ Tropiezos en la Nieve", MAIN + "/es/juegos/jolly-snow-tumble/"),
+],
+"jugar": [
+    ("Santa War 3D en JaJaGaming", MAIN + "/es/juegos/santa-war/"),
+    ("Papá Noel: Tropiezos en la Nieve en JaJaGaming", MAIN + "/es/juegos/jolly-snow-tumble/"),
+],
+"cuerpo": """
+<p>Si buscas <strong>juegos navideños gratis</strong> para abrir directo en el navegador, aquí tienes dos títulos con Santa como protagonista que no requieren descarga. Ambos son gratis, para un jugador y están clasificados 13+, aunque proponen estilos muy distintos: uno se enfoca en la acción arcade en 3D y el otro combina plataformas 2D estilo pixel con acertijos de física. En esta guía de GuíaGamer revisamos qué ofrece cada uno, sus controles en celular y PC, y qué conviene tomar en cuenta antes de probar estos juegos de Navidad para jugar en línea.</p>
+<h2 id="cuales">¿Qué juegos navideños gratis puedes jugar en el navegador?</h2>
+<p>Cuando buscas juegos de Santa Claus gratis sin descargar, ayuda ubicar de entrada el ritmo de cada título para elegir lo que prefieras:</p>
+<ul>
+<li><strong>Santa War 3D:</strong> acción arcade en 3D dentro del navegador, para un jugador y clasificado 13+. Guías a Santa por puentes largos, haces crecer un escuadrón que dispara solo y enfrentas a un jefe al final del tramo.</li>
+<li><strong>Papá Noel: Tropiezos en la Nieve (Jolly Snow Tumble):</strong> plataformas 2D estilo pixel con acertijos de física, gratis, para un jugador y clasificado 13+. Funciona en celular, tableta o PC, está disponible en español o inglés y consiste en repartir regalos y rescatar a los 9 renos.</li>
+</ul>
+<h2 id="santa-war-3d">Santa War 3D: guía a Santa por puentes en 3D</h2>
+<p>En Santa War 3D llevas a Santa a lo largo de un puente extenso mientras tu escuadrón dispara solo, así que no necesitas apuntar. Tu tarea principal es moverte con precisión y elegir las puertas adecuadas:</p>
+<ul>
+<li><strong>Puertas azules:</strong> suman Santas a tu escuadrón.</li>
+<li><strong>Puertas rojas:</strong> restan Santas.</li>
+<li><strong>Puerta x2:</strong> duplica el número actual de Santas.</li>
+</ul>
+<p>No pierdas de vista el contador: si el número llega a cero, pierdes la partida. El objetivo es llegar al final del puente, vencer al jefe y desbloquear el siguiente mapa. Hay <strong>6 mapas</strong> disponibles: Ártico, Ciudad, Volcán, Neón, Pantano y Vacío. Después del nivel 6, los mapas se repiten con un recorrido más largo.</p>
+<p>Con el oro que juntas puedes subir cuatro mejoras: <strong>Cadencia, Daño, Oro/Baja y Clones</strong>. Si pierdes una partida, conservas el oro para seguir mejorando tu escuadrón en el siguiente intento.</p>
+<p>Algunos consejos útiles antes de avanzar:</p>
+<ul>
+<li>Con un solo Santa, evita las puertas rojas para no quedarte en cero.</li>
+<li>Dispara a las puertas al acercarte para que suban.</li>
+<li>En el mapa Ciudad, aprovecha los barriles explosivos: derrotan monstruos y te dan oro.</li>
+<li>Guarda el salto para esquivar los ataques del jefe.</li>
+</ul>
+<p>Puedes entrar al juego aquí: <a href="https://jajagaming.com/es/juegos/santa-war/">Jugar Santa War 3D</a>.</p>
+<h2 id="tropiezos-en-la-nieve">Papá Noel: Tropiezos en la Nieve, rescata a los 9 renos</h2>
+<p>Si te llama más la atención un juego de los renos de Santa con acertijos y plataformas, Papá Noel: Tropiezos en la Nieve (Jolly Snow Tumble) apuesta por plataformas 2D estilo pixel con acertijos de física. Es gratis, para un jugador, clasificado 13+ y se puede jugar en español o inglés desde celular, tableta o PC.</p>
+<p>Aquí acompañas a Papá Noel a través de <strong>9 niveles nevados</strong> para repartir regalos y rescatar a sus 9 renos, de Dasher a Rudolph, con la meta de volver a casa. En cada nivel sigues tres pasos concretos:</p>
+<ol>
+<li>Acércate a los 5 niños para darles su regalo.</li>
+<li>Resuelve acertijos con cajas y palancas para liberar al reno del nivel.</li>
+<li>Sube al trineo para completar la fase.</li>
+</ol>
+<p>Si quieres repasar quién es quién antes de empezar el rescate, consulta <a href="https://jajagaming.com/es/blog/como-se-llaman-los-renos-de-santa/">los nombres de los 9 renos de Santa</a>.</p>
+<p>Para comenzar tu partida en el navegador, entra a <a href="https://jajagaming.com/es/juegos/jolly-snow-tumble/">Jugar Papá Noel: Tropiezos en la Nieve</a>.</p>
+<h2 id="controles">Cómo se juegan en celular y en PC</h2>
+<p>Si buscas juegos navideños para jugar en el celular o prefieres usar teclado y mouse en PC, aquí tienes los controles de cada título:</p>
+<h3>Controles de Santa War 3D</h3>
+<ul>
+<li><strong>En celular:</strong> toca la pantalla para empezar; desliza a izquierda o derecha, o mantén ◀ y ▶ para moverte.</li>
+<li><strong>En PC:</strong> presiona Espacio o Enter para empezar; muévete con A/D, las flechas o el mouse; pausa con Esc o P.</li>
+<li><strong>Contra el jefe:</strong> salta con Espacio, W, ↑ o el botón SALTAR.</li>
+</ul>
+<h3>Controles de Papá Noel: Tropiezos en la Nieve</h3>
+<ul>
+<li><strong>En celular:</strong> botones en pantalla.</li>
+<li><strong>En PC:</strong> A/D o ←/→ para moverte; W, ↑ o Espacio para saltar y trepar; S o ↓ para bajar; R para reiniciar el nivel; Esc o P para pausar.</li>
+</ul>
+<h2 id="cual-elegir">¿Cuál elegir según tu estilo de juego?</h2>
+<p>Elige <strong>Santa War 3D</strong> si prefieres acción arcade en 3D donde tu escuadrón dispara solo, con mejoras con oro que conservas aunque pierdas y peleas contra jefes en 6 mapas que después del nivel 6 se repiten con un recorrido más largo.</p>
+<p>Ve por <strong>Papá Noel: Tropiezos en la Nieve</strong> si buscas un juego de los renos de Santa basado en plataformas 2D estilo pixel, acertijos de física con cajas y palancas y 9 niveles nevados donde repartes regalos a 5 niños por fase. Como ambos son juegos navideños gratis de navegador, puedes probar los dos y decidir cuál encaja mejor contigo.</p>
+""",
+"fuentes": [
+    ("Santa War 3D – página del juego en JaJaGaming", MAIN + "/es/juegos/santa-war/"),
+    ("Papá Noel: Tropiezos en la Nieve (Jolly Snow Tumble) – página del juego en JaJaGaming", MAIN + "/es/juegos/jolly-snow-tumble/"),
+],
+},
+{
 "slug": "buscaminas-reglas-historia-trucos",
-"cat": "rompecabezas", "tendencia": 1, "juego": "minesweeper", "tint": "#2e7d32",
+"cat": "rompecabezas", "tendencia": 2, "juego": "minesweeper", "tint": "#2e7d32",
 "titulo": "Buscaminas: cómo leer los números y por qué llegó a todas las PC con Windows",
 "corto": "Buscaminas",
 "desc": "Aprende a jugar buscaminas: qué significan los números, cómo marcar minas y de dónde salió el juego que traían las computadoras con Windows.",
@@ -63,7 +151,7 @@ ARTICULOS = [
 },
 {
 "slug": "domino-reglas-mexico-historia",
-"cat": "juegos-de-mesa", "tendencia": 2, "juego": "dominoes", "tint": "#2e6b5e",
+"cat": "juegos-de-mesa", "tendencia": 3, "juego": "dominoes", "tint": "#2e6b5e",
 "titulo": "Dominó: reglas para jugar como en México, de las mulas al tranque",
 "corto": "Dominó",
 "desc": "Las reglas del dominó doble seis como se juega en México: cuántas fichas reparten, qué son las mulas, cuándo hay tranque y de dónde viene el juego.",
@@ -111,7 +199,7 @@ ARTICULOS = [
 },
 {
 "slug": "solitario-klondike-reglas-trucos",
-"cat": "cartas", "tendencia": 3, "juego": "solitaire", "tint": "#2f5d9e",
+"cat": "cartas", "tendencia": 4, "juego": "solitaire", "tint": "#2f5d9e",
 "titulo": "Solitario clásico: reglas del Klondike y el truco del becario de Microsoft",
 "corto": "Solitario",
 "desc": "Reglas del solitario Klondike, la diferencia entre robar 1 y robar 3 cartas, trucos para ganar más y la historia del solitario que venía en Windows.",
@@ -157,7 +245,7 @@ ARTICULOS = [
 },
 {
 "slug": "parchis-reglas-origen-pachisi",
-"cat": "juegos-de-mesa", "tendencia": 4, "juego": "parchis", "tint": "#3d6fb0",
+"cat": "juegos-de-mesa", "tendencia": 5, "juego": "parchis", "tint": "#3d6fb0",
 "titulo": "Parchís: reglas para comer, hacer barrera y llegar a la meta",
 "corto": "Parchís",
 "desc": "Cómo se juega al parchís: cuándo sale una ficha, cómo se come, qué es una barrera, qué pasa con tres seises seguidos y su origen en el pachisi de la India.",
@@ -211,7 +299,7 @@ ARTICULOS = [
 },
 {
 "slug": "gato-tres-en-linea-estrategia",
-"cat": "juegos-de-mesa", "tendencia": 5, "juego": "tic-tac-toe", "tint": "#1e5bd8",
+"cat": "juegos-de-mesa", "tendencia": 6, "juego": "tic-tac-toe", "tint": "#1e5bd8",
 "titulo": "El gato (tres en línea): cómo no perder nunca y su versión gigante",
 "corto": "Gato",
 "desc": "Estrategia para el juego del gato o tres en línea: por qué termina en empate si nadie se equivoca, cómo ganar y cómo es el gato gigante de 9 tableros.",
@@ -259,7 +347,7 @@ ARTICULOS = [
 },
 {
 "slug": "sudoku-reglas-trucos-historia",
-"cat": "rompecabezas", "tendencia": 6, "juego": "sudoku", "tint": "#0e6e6a",
+"cat": "rompecabezas", "tendencia": 7, "juego": "sudoku", "tint": "#0e6e6a",
 "titulo": "Sudoku: reglas, trucos para resolverlo y su viaje de Estados Unidos a Japón",
 "corto": "Sudoku",
 "desc": "Las reglas del sudoku, trucos para no atorarte y la historia de cómo un arquitecto de Indiana y un juez de Hong Kong lo hicieron famoso en todo el mundo.",
