@@ -18,9 +18,102 @@ CATS = [
      "intro": "Solitarios y juegos de cartas que se juegan en un ratito."},
     {"slug": "navidad", "nombre": "Juegos de Navidad", "chip": ("#fde4e1", "#a3221a"),
      "intro": "Juegos navideños gratis con Santa, renos y nieve para jugar en el navegador."},
+    {"slug": "relajantes", "nombre": "Juegos relajantes", "chip": ("#e8e1fb", "#4a2f8f"),
+     "intro": "Juegos cozy para bajar el ritmo: lluvia, música tranquila y cero presión."},
 ]
 
 ARTICULOS = [
+{
+"slug": "van-santai-juego-cozy-camper-van",
+"fecha": "2026-12-21",
+"cat": "relajantes", "tendencia": 3, "juego": "van-santai", "tint": "#4a2f8f",
+"imagen": "/img/van-santai.svg",
+"seo_title": "Van Santai: juego cozy de una camper van bajo la lluvia",
+"titulo": "Van Santai: tu refugio en camper van bajo la lluvia",
+"corto": "Van Santai",
+"desc": "Guía de Van Santai, el juego cozy en el navegador: cómo jugar, objetos que puedes tocar, clima, jugar con amigos, trucos y preguntas frecuentes.",
+"plataforma": "Navegador en celular y PC",
+"creador": "Van Santai",
+"facts": [
+    ("Juego", "Van Santai"),
+    ("Tipo", "Juego cozy en 3D, sin ganar ni perder"),
+    ("Plataforma", "Navegador en celular y PC"),
+    ("Jugadores", "Solo o en sala privada con hasta 4 amigos"),
+    ("Precio", "Entrar es gratis; algunas vistas del mapa son de pago"),
+],
+"antojo": "<b>¿Se te antojó un rato tranquilo bajo la lluvia?</b> Entra a Van Santai desde el navegador o descubre más juegos gratis en JaJaGaming.",
+"botones": [
+    ("▶ Jugar Van Santai", "https://vansantai.mtorique.com/"),
+    ("▶ Más juegos en JaJaGaming", MAIN + "/es/"),
+],
+"donde": "¿Dónde jugar Van Santai?",
+"jugar": [
+    ("Van Santai – sitio oficial del juego", "https://vansantai.mtorique.com/"),
+    ("Más juegos gratis en JaJaGaming", MAIN + "/es/"),
+],
+"cuerpo": """
+<p>Afuera cae un aguacero, pero adentro la van está cálida, la cama ya está tendida y no tienes que ir a ningún lado. Así te recibe <strong>Van Santai</strong>, un juego cozy en 3D que se juega directo en el navegador en <a href="https://vansantai.mtorique.com/">vansantai.mtorique.com</a>. Su propuesta es sencilla: sentarte, tomar algo, mirar el paisaje y pasar el rato a tu propio ritmo. Ya sea que busques un momento tranquilo a solas o una reunión relajada con hasta cuatro amigos, esta camper van convierte la lluvia en un espacio acogedor.</p>
+<h2 id="que-es">¿Qué es Van Santai?</h2>
+<p>Este juego relajante en 3D te invita a descansar dentro de una camper van bajo el lema <em>“Sit, sip, watch and hang out”</em> (sentarte, beber algo, mirar y pasar el rato). Aquí no existen misiones, puntajes ni formas de ganar o perder. Todo consiste en explorar con calma y tocar los objetos a tu alrededor.</p>
+<p>Los paisajes están ambientados en Malasia, desde el movimiento de Kuala Lumpur hasta un kampung (un pueblo tradicional malayo) o la carretera abierta. Puedes entrar por tu cuenta para despejarte o compartir tu van con otras personas.</p>
+<h2 id="como-jugar">Cómo jugar Van Santai</h2>
+<h3>Entrar a la van y moverte</h3>
+<p>En la pantalla inicial verás <strong>Get in</strong> (entrar a la van) y <strong>Join a friend’s van</strong> (unirse a la van de un amigo); si tu navegador lo permite, también aparece <strong>Put it on your home screen</strong> (agregar a la pantalla de inicio). Ya dentro, toca <strong>Your look</strong> (tu apariencia) para personalizar tu personaje o prueba <strong>Surprise me</strong> (sorpréndeme) para elegir un estilo al azar.</p>
+<p>Arrastra la pantalla para mirar a tu alrededor y muévete entre los tres asientos —<strong>Bed</strong> (cama), <strong>Table</strong> (mesa) y <strong>Front seat</strong> (asiento delantero)— con las flechas, que muestran el nombre del siguiente asiento. Todo lo que tiene tono latón (<em>brass</em>) o amarillo cempasúchil (<em>marigold</em>) se puede tocar, y el botón <strong>?</strong> (<em>Show what can be tapped</em>, mostrar qué se puede tocar) resalta cada objeto interactivo.</p>
+<h3>Interactuar con los objetos</h3>
+<p>El interior de esta camper van guarda decenas de gestos cotidianos. Puedes usar <strong>Pet the cat</strong> (acariciar al gato), encender la televisión principal, la del tablero o la TV junto a la cama, que se puede plegar o colgar, y pegar un enlace de YouTube para verlo en la TV. En la radio puedes encenderla, cambiar de estación, regular el volumen y escuchar <strong>Late night lo-fi</strong> (música lo-fi nocturna).</p>
+<p>Si quieres variar la rutina, cocina con la estufa y el sartén, sirve el plato para comerlo, usa la tetera o abre la llave del agua. También encontrarás un ukelele, un kompang (un tambor de mano), una pelota de <a href="https://es.wikipedia.org/wiki/Sepak_takraw">takraw</a> (la pelota tejida del sepak takraw, un deporte muy popular en el sudeste asiático) para pasarla, dados para lanzar y burbujas para soplar.</p>
+<p>Además, puedes ajustar la lámpara de mesa, la <strong>mood light</strong> (luz ambiental que cambia de color), el farol y las cortinas, una por una o todas juntas. Incluso puedes limpiar los vidrios, empañar las ventanas o el parabrisas para escribir, tocar el claxon, saludar con la mano y usar la cámara para cambiar el ángulo, hacer zoom, elegir el formato <strong>Post</strong> (publicación), <strong>Story</strong> (historia) o <strong>Square</strong> (cuadrado), añadir marco, guardar y compartir.</p>
+<h3>Cambiar el clima, la hora y el lugar</h3>
+<p>En la pantalla <strong>Where to?</strong> (¿a dónde?) del tablero eliges tres momentos del día: <strong>Morning</strong> (mañana), <strong>Afternoon</strong> (tarde) y <strong>Night</strong> (noche). También hay seis climas: <strong>Clear</strong> (despejado), <strong>Cloudy</strong> (nublado), <strong>Drizzle</strong> (llovizna), <strong>Rain</strong> (lluvia), <strong>Heavy</strong> (aguacero) y <strong>Storm</strong> (tormenta con truenos lejanos). Dentro del juego reciben además nombres en malayo, como <em>Hujan</em> (lluvia) o <em>Lebat</em> (aguacero), y hay un control para subir o bajar el sonido de lluvia y relajarte a tu gusto.</p>
+<p>En esa misma pantalla eliges el destino: <strong>Kuala Lumpur</strong> (la capital de Malasia), <strong>Highway</strong> (carretera), <strong>Kampung</strong> (pueblo rural), <strong>Tea hills</strong> (las colinas de té de Cameron Highlands) y <strong>Tunnels</strong> (túneles). También puedes ajustar el tráfico, desde <strong>None</strong> (sin tráfico) hasta <strong>Standstill</strong> (embotellamiento), hacer una parada en el <strong>Café stop</strong> y alternar entre <strong>Drive or park</strong> (manejar o estacionarte). Algunas vistas del mapa son de pago: llevan un candado (🔒) y se abren con un <strong>unlock code</strong> (código de desbloqueo).</p>
+<h3>Jugar con amigos</h3>
+<p>En una sala privada, una persona crea el espacio y hasta cuatro amigos entran con un código de seis caracteres. Todos comparten la TV, la radio, las luces, el clima y los objetos, además de chat, micrófono, pantalla compartida y <strong>Present</strong> (presentar fotos o archivos PDF).</p>
+<p>Por su parte, <strong>Open van</strong> (van pública) te conecta con personas desconocidas en el camino, así que conviene usar un apodo. Ahí solo se habilitan el chat y los saludos: no hay micrófono, enlaces, imágenes, pantalla compartida ni escritura en vidrios. El filtro de lenguaje ofensivo siempre está activo en Open van, y es opcional en salas privadas.</p>
+<h2 id="caracteristicas">Características destacadas</h2>
+<ul>
+<li><strong>Clima y horarios flexibles:</strong> combina tres momentos del día con seis climas y regula el volumen de la lluvia a tu gusto.</li>
+<li><strong>Objetos llenos de detalle:</strong> acaricia al gato, cocina, toca el ukelele o el kompang, pasa la pelota de takraw, sopla burbujas y escribe en los vidrios.</li>
+<li><strong>TV y radio en tu van:</strong> pega un enlace de YouTube para verlo en la TV, o pon la estación Late night lo-fi de fondo.</li>
+<li><strong>Modo cámara práctico:</strong> cambia ángulo y zoom, selecciona formato Post, Story o Square, añade un marco y guarda o comparte tus fotos.</li>
+<li><strong>Dos formas de convivir:</strong> comparte todo en salas privadas con hasta cuatro amigos o entra a Open van con chat moderado.</li>
+<li><strong>Gráficos adaptables:</strong> ajusta la calidad entre Auto (baja sola si el juego se traba), High (alta), Medium (media) o Low (baja).</li>
+</ul>
+<h2 id="consejos">Consejos y trucos</h2>
+<ul>
+<li><strong>Empieza con el botón ?:</strong> tócalo al entrar para ubicar rápido cada objeto interactivo y busca detalles en latón o cempasúchil.</li>
+<li><strong>Arma tu rincón de concentración:</strong> combina Heavy con Night, enciende la radio en Late night lo-fi y ajusta el sonido de lluvia para relajarte mientras estudias o lees.</li>
+<li><strong>Tenlo a la mano en tu celular:</strong> usa Put it on your home screen desde el inicio, si tu navegador lo permite, para abrir tu van con un toque.</li>
+<li><strong>Escoge el encuadre adecuado:</strong> cambia la cámara a Story para fotos verticales, o a Square o Post, antes de añadir un marco y compartir.</li>
+<li><strong>Abre sala privada con conocidos:</strong> si planeas usar micrófono, enlaces de YouTube, pantalla compartida o Present, evita Open van y crea una sala privada.</li>
+<li><strong>Ajusta la calidad gráfica:</strong> deja Auto para que no se trabe, o baja a mano a Medium o Low si tu equipo necesita más fluidez.</li>
+</ul>
+<h2 id="por-que-jugar">¿Por qué jugar Van Santai?</h2>
+<p>Abrir este juego cozy es una manera sencilla de bajar el ritmo cuando el día se siente pesado. Como no existen metas ni derrotas, puedes explorar a tu paso y quedarte cuanto quieras sin presión.</p>
+<p>Al ser un juego en el navegador, entras en segundos sin instalar nada. Además, funciona igual de bien para despejarte a solas o para jugar con amigos a distancia dentro de un mismo espacio cálido. Todo eso lo convierte en un juego relajante muy fácil de disfrutar en cualquier pausa.</p>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes sobre Van Santai</h2>
+<h3>¿Necesito descargar algo para jugar?</h3>
+<p>No hace falta instalar nada, porque el juego corre directo en tu navegador web. Solo abres la página, tocas Get in (entrar a la van) y comienzas a explorar. Si entras desde tu celular y tu navegador lo permite, también puedes usar Put it on your home screen (agregar a la pantalla de inicio) para tener un acceso rápido.</p>
+<h3>¿Van Santai es gratis?</h3>
+<p>Puedes entrar y jugar sin pagar: los objetos, el clima, la radio y los modos para jugar con amigos están disponibles desde el inicio. Solo algunas vistas del mapa son de pago; se reconocen por el candado (🔒) y se abren con un unlock code (código de desbloqueo).</p>
+<h3>¿Se puede jugar en el celular?</h3>
+<p>Sí, puedes jugar desde el navegador de tu celular y, si tu navegador lo permite, guardar un acceso directo con Put it on your home screen (agregar a la pantalla de inicio). Si notas que se traba, deja la calidad gráfica en Auto (automática) o bájala a Medium (media) o Low (baja) para que corra fluido.</p>
+<h3>¿Cuántos amigos pueden entrar?</h3>
+<p>En una sala privada de Van Santai, una persona abre el cuarto y hasta cuatro amigos se unen (cinco personas en total) con un código de seis caracteres. Todos comparten la TV, la radio, las luces, el clima y cada objeto.</p>
+<h3>¿Qué diferencia hay entre una sala privada y una Open van?</h3>
+<p>La sala privada funciona con código e incluye chat, micrófono, pantalla compartida, enlaces y Present (presentar fotos o PDF). En cambio, Open van (van pública) te junta con desconocidos y solo permite chat y saludos, sin micrófono, enlaces, imágenes, pantalla compartida ni escritura en vidrios.</p>
+<h3>¿Es seguro el chat dentro del juego?</h3>
+<p>El chat incluye un filtro de lenguaje ofensivo que siempre está activo en Open van (van pública) y que puedes activar o desactivar en salas privadas. Además, en la van pública conviene usar un apodo, y ahí están desactivados el micrófono, los enlaces, las imágenes y la pantalla compartida.</p>
+<h3>¿Se puede ver YouTube dentro del juego?</h3>
+<p>Sí: pegas el enlace en el recuadro de YouTube, tocas Put it on (ponerlo) y el video aparece en la TV. En salas privadas todos comparten la misma TV; en Open van (van pública), los enlaces están desactivados.</p>
+<h2 id="conclusion">Un refugio al alcance de un clic</h2>
+<p>Van Santai demuestra que no hacen falta retos complicados para pasar un buen rato frente a la pantalla. Su mezcla de lluvia, luces cálidas, detalles de Malasia y convivencia sin prisas lo convierte en un pequeño refugio al alcance de un clic. Si te gustan las propuestas tranquilas, cozy y listas para abrir directo desde tu navegador, descubre <a href="https://jajagaming.com/es/">más juegos gratis en JaJaGaming</a> y encuentra tu próxima pausa favorita del día.</p>
+""",
+"fuentes": [
+    ("Van Santai – sitio oficial del juego (revisado en el juego el 21 de diciembre de 2026)", "https://vansantai.mtorique.com/"),
+    ("Sepak takraw – Wikipedia en español", "https://es.wikipedia.org/wiki/Sepak_takraw"),
+],
+},
 {
 "slug": "pinata-navidena-como-se-juega-posadas",
 "fecha": "2026-12-16",
@@ -177,7 +270,7 @@ ARTICULOS = [
 },
 {
 "slug": "buscaminas-reglas-historia-trucos",
-"cat": "rompecabezas", "tendencia": 3, "juego": "minesweeper", "tint": "#2e7d32",
+"cat": "rompecabezas", "tendencia": 4, "juego": "minesweeper", "tint": "#2e7d32",
 "titulo": "Buscaminas: cómo leer los números y por qué llegó a todas las PC con Windows",
 "corto": "Buscaminas",
 "desc": "Aprende a jugar buscaminas: qué significan los números, cómo marcar minas y de dónde salió el juego que traían las computadoras con Windows.",
@@ -224,7 +317,7 @@ ARTICULOS = [
 },
 {
 "slug": "domino-reglas-mexico-historia",
-"cat": "juegos-de-mesa", "tendencia": 4, "juego": "dominoes", "tint": "#2e6b5e",
+"cat": "juegos-de-mesa", "tendencia": 5, "juego": "dominoes", "tint": "#2e6b5e",
 "titulo": "Dominó: reglas para jugar como en México, de las mulas al tranque",
 "corto": "Dominó",
 "desc": "Las reglas del dominó doble seis como se juega en México: cuántas fichas reparten, qué son las mulas, cuándo hay tranque y de dónde viene el juego.",
@@ -272,7 +365,7 @@ ARTICULOS = [
 },
 {
 "slug": "solitario-klondike-reglas-trucos",
-"cat": "cartas", "tendencia": 5, "juego": "solitaire", "tint": "#2f5d9e",
+"cat": "cartas", "tendencia": 6, "juego": "solitaire", "tint": "#2f5d9e",
 "titulo": "Solitario clásico: reglas del Klondike y el truco del becario de Microsoft",
 "corto": "Solitario",
 "desc": "Reglas del solitario Klondike, la diferencia entre robar 1 y robar 3 cartas, trucos para ganar más y la historia del solitario que venía en Windows.",
@@ -318,7 +411,7 @@ ARTICULOS = [
 },
 {
 "slug": "parchis-reglas-origen-pachisi",
-"cat": "juegos-de-mesa", "tendencia": 6, "juego": "parchis", "tint": "#3d6fb0",
+"cat": "juegos-de-mesa", "tendencia": 7, "juego": "parchis", "tint": "#3d6fb0",
 "titulo": "Parchís: reglas para comer, hacer barrera y llegar a la meta",
 "corto": "Parchís",
 "desc": "Cómo se juega al parchís: cuándo sale una ficha, cómo se come, qué es una barrera, qué pasa con tres seises seguidos y su origen en el pachisi de la India.",
@@ -372,7 +465,7 @@ ARTICULOS = [
 },
 {
 "slug": "gato-tres-en-linea-estrategia",
-"cat": "juegos-de-mesa", "tendencia": 7, "juego": "tic-tac-toe", "tint": "#1e5bd8",
+"cat": "juegos-de-mesa", "tendencia": 8, "juego": "tic-tac-toe", "tint": "#1e5bd8",
 "titulo": "El gato (tres en línea): cómo no perder nunca y su versión gigante",
 "corto": "Gato",
 "desc": "Estrategia para el juego del gato o tres en línea: por qué termina en empate si nadie se equivoca, cómo ganar y cómo es el gato gigante de 9 tableros.",
@@ -420,7 +513,7 @@ ARTICULOS = [
 },
 {
 "slug": "sudoku-reglas-trucos-historia",
-"cat": "rompecabezas", "tendencia": 8, "juego": "sudoku", "tint": "#0e6e6a",
+"cat": "rompecabezas", "tendencia": 9, "juego": "sudoku", "tint": "#0e6e6a",
 "titulo": "Sudoku: reglas, trucos para resolverlo y su viaje de Estados Unidos a Japón",
 "corto": "Sudoku",
 "desc": "Las reglas del sudoku, trucos para no atorarte y la historia de cómo un arquitecto de Indiana y un juez de Hong Kong lo hicieron famoso en todo el mundo.",
