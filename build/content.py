@@ -20,13 +20,119 @@ CATS = [
      "intro": "Juegos navideños gratis con Santa, renos y nieve para jugar en el navegador."},
     {"slug": "relajantes", "nombre": "Juegos relajantes", "chip": ("#e8e1fb", "#4a2f8f"),
      "intro": "Juegos cozy para bajar el ritmo: lluvia, música tranquila y cero presión."},
+    {"slug": "habilidad", "nombre": "Juegos de habilidad", "chip": ("#ffe3cc", "#a3400a"),
+     "intro": "Saltos, reflejos y trampas para medir tu paciencia en juegos difíciles online."},
 ]
 
 ARTICULOS = [
 {
+"slug": "troll-levels-juego-habilidad",
+"fecha": "2026-12-21",
+"cat": "habilidad", "tendencia": 3, "juego": "troll-levels", "tint": "#b3261e",
+"seo_title": "Troll Levels: plataformas 2D llenas de trampas gratis",
+"titulo": "Troll Levels: el reto de plataformas que se burla de tus reflejos",
+"corto": "Troll Levels",
+"desc": "¿Crees que puedes superar Troll Levels? Esquiva pisos falsos, botones trampa y picos sorpresa en este reto 2D gratis en navegador. ¡Pruébalo ya!",
+"plataforma": "Navegador en celular, tableta y PC",
+"creador": "JaJaGaming",
+"facts": [
+    ("Juego", "Troll Levels (Niveles Troll)"),
+    ("Tipo", "Plataformas 2D con trampas"),
+    ("Niveles", "5, abiertos desde el inicio"),
+    ("Plataforma", "Navegador en celular, tableta y PC"),
+    ("Precio", "Gratis, sin descargas (0,2 MB)"),
+    ("Creador", "JaJaGaming"),
+],
+"antojo": "<b>¿Crees que no te van a trolear?</b> Juega Troll Levels gratis en JaJaGaming, al instante en el navegador y sin descargas.",
+"botones": [
+    ("▶ Jugar Troll Levels", MAIN + "/es/juegos/troll-levels/"),
+    ("▶ Juegos de habilidad", MAIN + "/es/categoria/habilidad/"),
+],
+"donde": "¿Dónde jugar Troll Levels gratis?",
+"jugar": [
+    ("Troll Levels en JaJaGaming", MAIN + "/es/juegos/troll-levels/"),
+    ("Más juegos de habilidad gratis en JaJaGaming", MAIN + "/es/categoria/habilidad/"),
+],
+"cuerpo": """
+<p>Ves un piso firme frente a ti, das un paso confiado y, en un instante, desaparece bajo tus pies mientras unas nubes al fondo se ríen de tu caída. Si te ha pasado algo así, bienvenido a <strong>Troll Levels</strong>, un juego troll de plataformas 2D hecho para jugarte bromas en cada tramo. Aquí tu verdadero rival no es un reloj, sino tu propia confianza. ¿Crees que puedes llegar a la meta sin caer en sus engaños y sin perder la paciencia?</p>
+<h2 id="que-es">¿Qué es Troll Levels?</h2>
+<p>Conocido en español como <em>Niveles Troll</em>, es un título original de JaJaGaming pensado para un solo jugador y clasificado para mayores de 13 años dentro de las categorías de Habilidad y Arcade. Si disfrutas los juegos difíciles online, aquí encontrarás cinco niveles troll donde casi cualquier elemento busca hacerte caer con humor.</p>
+<p>Corre directo en el navegador mediante tecnología HTML5 Canvas, pesa apenas 0,2 MB y no exige descargas. Funciona en celular (en vertical u horizontal), tableta y PC, es completamente gratis y ofrece interfaz en español e inglés con el botón <strong>ES/EN</strong>.</p>
+<h2 id="como-jugar">Cómo jugar Troll Levels</h2>
+<h3>Controles en celular y en PC</h3>
+<p>Los controles son directos para que puedas reaccionar al instante:</p>
+<table>
+<thead><tr><th>Acción</th><th>Botón táctil</th><th>Teclas en PC</th></tr></thead>
+<tbody>
+<tr><td>Caminar</td><td>◀ ▶</td><td>A / D o ← →</td></tr>
+<tr><td>Saltar</td><td><strong>SALTAR</strong></td><td>Espacio, W o ↑</td></tr>
+<tr><td>Reintentar</td><td><strong>↻</strong></td><td>R</td></tr>
+<tr><td>Elegir nivel</td><td>Barra superior (1–5)</td><td>1–5</td></tr>
+<tr><td>Pausar</td><td>Botón de pausa</td><td>P o Esc</td></tr>
+</tbody>
+</table>
+<p>Un detalle clave: un toque corto en <strong>SALTAR</strong> te da un brinco bajito, mientras que dejarlo presionado te permite saltar más alto. También puedes apagar o prender el sonido y elegir entre cinco colores para tu personaje (el rojo viene por defecto).</p>
+<h3>El objetivo: encontrar la puerta de verdad</h3>
+<p>La indicación inicial parece sencilla: caminar hacia la puerta con bandera y cruzarla. El problema es que el juego ama romper esa promesa apenas te acercas. Entre accesos falsos, salidas que cambian de lugar y puertas con candado, tu misión real es descubrir qué entrada es auténtica y cruzarla de una pieza.</p>
+<h3>Caer, reintentar y el contador FALLOS</h3>
+<p>Aquí no existen vidas limitadas ni pantallas largas de espera. Cada vez que caes en una trampa, el marcador <strong>FALLOS</strong> suma uno; luego tocas <strong>↻</strong> o presionas R y vuelves a intentarlo al instante. Además, al fallar aparece un mensaje burlón que explica qué te atrapó y suele servirte como pista para superarlo.</p>
+<h3>Los 5 niveles</h3>
+<p>Los cinco retos vienen abiertos desde el primer minuto, así que puedes cambiar entre ellos con la barra superior o las teclas 1–5. Cada etapa es más larga que la anterior y estos niveles troll suben la malicia poco a poco. El quinto, marcado como «5 %», mide casi el doble que el primero y concentra más sorpresas. Cada vez que superas un nivel aparece <strong>¡NIVEL COMPLETADO!</strong>, que te reta a seguir con trampas aún más pasadas de lanza.</p>
+<h2 id="caracteristicas">Características destacadas</h2>
+<ul>
+<li><strong>Ultraligero y sin descargas:</strong> solo pesa 0,2 MB en HTML5 Canvas y carga directo en tu navegador.</li>
+<li><strong>Multidispositivo real:</strong> juega gratis en PC, tableta o celular, tanto en posición vertical como horizontal.</li>
+<li><strong>Cinco niveles abiertos de inicio:</strong> explora del 1 al 5 en el orden que quieras, sin esperar desbloqueos.</li>
+<li><strong>Reinicio instantáneo:</strong> sin límite de vidas; presionas R o tocas ↻ y vuelves a intentarlo al momento.</li>
+<li><strong>Humor con sabor mexicano:</strong> las trampas te gritan avisos como «¡Cantaste victoria muy pronto!» o «¡Aguas con el techo!» mientras las nubes se ríen al fondo.</li>
+<li><strong>Toque personal:</strong> elige entre cinco colores para tu personaje y controla el sonido cuando quieras.</li>
+<li><strong>Dos idiomas a un clic:</strong> cambia la interfaz entre español e inglés con el botón ES/EN.</li>
+</ul>
+<h2 id="trampas">Las trampas más famosas</h2>
+<p>Parte del encanto de Troll Levels está en voltear lo que cualquier jugador da por hecho. Estas son algunas de las jugadas más traicioneras que te esperan:</p>
+<ul>
+<li><strong>Pisos, picos y techos sorpresa:</strong> suelos que se hunden al pisarlos, picos que corren hacia ti, bloques invisibles que te dan un coscorrón con un «¡Pum!» y avisos de peligro en el techo.</li>
+<li><strong>Botones al revés:</strong> el botón verde ✓ deja caer una pesa de 10T, mientras que el rojo ✕ —el que parece peligroso— es el que realmente abre paso.</li>
+<li><strong>El ojo gigante:</strong> avanza mientras duerme (Zzz) y quédate quieto en el piso si se pone rojo; el amarillo avisa antes, y recuerda que brincar también cuenta como moverte.</li>
+<li><strong>Soles con maña:</strong> unos caen cuando saltas y otros te castigan si te detienes demasiado, con un «¡Deja de campear!».</li>
+<li><strong>Cajas de madera engañosas:</strong> se ven iguales, pero según la etapa se hunden, aguantan tu peso o salen disparadas hacia los picos del techo.</li>
+</ul>
+<h2 id="consejos">Consejos y trucos</h2>
+<ul>
+<li><strong>Lee cada mensaje al caer:</strong> las frases tras un fallo no solo dan risa; casi siempre delatan la trampa y cómo librarla.</li>
+<li><strong>Mide la altura de tus brincos:</strong> usa toques cortos en SALTAR para saltos bajos y deja presionado solo cuando necesites más altura.</li>
+<li><strong>Ignora las estrellas brillantes:</strong> aunque parezcan premio extra, son un anzuelo; pasa de largo sin tocarlas.</li>
+<li><strong>Adelanta el salto en las orillas:</strong> si topas con pegamento oculto en un borde, brinca un paso antes para no quedarte atorado.</li>
+<li><strong>Desconfía de lo bonito:</strong> puertas y botones pueden mentirte; fíjate en el color de la bandera y prueba lo opuesto cuando algo se vea demasiado fácil.</li>
+<li><strong>Aprovecha las teclas 1–5 y R:</strong> si un tramo se te atora, reinicia en seco con R o cambia de etapa para volver después con la mente fresca.</li>
+</ul>
+<h2 id="por-que-jugar">¿Por qué jugar Troll Levels?</h2>
+<p>Dentro de los juegos difíciles online, este juego troll destaca por convertir cada error en una carcajada. Sus partidas son breves y directas, perfectas para despejarte unos minutos y medir tu paciencia en un juego de plataformas 2D donde el ingenio pesa más que la prisa.</p>
+<p>Además, al ser uno de esos juegos de habilidad gratis que abres directo en el navegador, resulta ideal para retar a tus amigos a ver quién completa las cinco etapas con menos FALLOS.</p>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes sobre Troll Levels</h2>
+<h3>¿Se puede jugar en el celular?</h3>
+<p>Sí, funciona directo en el navegador de tu celular, ya sea en vertical u horizontal, además de en tableta y PC. Pesa apenas 0,2 MB en HTML5 Canvas, no pide descargas y trae botones táctiles claros como ◀ ▶, SALTAR y ↻ para reaccionar rápido.</p>
+<h3>¿Troll Levels es gratis?</h3>
+<p>Sí, es totalmente gratis y se juega en el navegador sin descargar nada. Es un título original de JaJaGaming para un solo jugador, pensado para mayores de 13 años, con los cinco niveles abiertos desde el inicio y cambio entre español e inglés con ES/EN.</p>
+<h3>¿Cuántos niveles tiene y es imposible de pasar?</h3>
+<p>Tiene cinco niveles abiertos desde el principio, y todos se pueden superar aunque parezcan injustos al primer intento. Cada etapa es más larga que la anterior y el quinto nivel, identificado como «5 %», dura casi el doble que el primero y concentra la mayor cantidad de trampas.</p>
+<h3>¿Se guarda mi progreso o mi récord de FALLOS?</h3>
+<p>No, el juego no guarda tu avance ni tus marcas personales. Si recargas la página, el contador de FALLOS regresa a cero. Lo único que se mantiene guardado entre visitas son tus preferencias básicas: el idioma seleccionado, el ajuste de sonido y el color de tu personaje.</p>
+<h3>¿Por qué no puedo saltar en la orilla?</h3>
+<p>Cuando intentas brincar al filo de una plataforma y tu personaje no responde, significa que pisaste una tira oculta de pegamento; el propio juego te avisa con un «¡Pegamento! ¡No puedes saltar!». La solución es muy sencilla: salta un paso antes de llegar al borde.</p>
+<h3>¿Cómo distingo la puerta falsa y por qué me eliminó la estrella?</h3>
+<p>La puerta falsa se reconoce porque tiene piedra y bandera rojas, mientras que en el cuarto nivel la puerta verdadera lleva candado y pide conseguir primero una llave dorada. En cuanto a la estrella brillante que ves flotando, no es un premio: es un señuelo que conviene esquivar.</p>
+<h2 id="conclusion">¿Te animas al reto?</h2>
+<p>Si te gustan los retos rápidos que ponen a prueba tus reflejos y tu buen humor, Troll Levels tiene todo para atraparte un buen rato. Cada trampa sorprende, cada caída arranca una risa y superar la etapa «5 %» se siente como toda una hazaña. ¿Te animas a comprobar con cuántos FALLOS llegas al final? Entra ahora, <a href="https://jajagaming.com/es/juegos/troll-levels/">juega Troll Levels gratis</a> y luego descubre <a href="https://jajagaming.com/es/categoria/habilidad/">más juegos de habilidad gratis en JaJaGaming</a>.</p>
+""",
+"fuentes": [
+    ("Troll Levels – página del juego en JaJaGaming (cómo jugar, trucos, información y preguntas)", MAIN + "/es/juegos/troll-levels/"),
+],
+},
+{
 "slug": "van-santai-juego-cozy-camper-van",
 "fecha": "2026-12-21",
-"cat": "relajantes", "tendencia": 3, "juego": "van-santai", "tint": "#4a2f8f",
+"cat": "relajantes", "tendencia": 4, "juego": "van-santai", "tint": "#4a2f8f",
 "imagen": "/img/van-santai.svg",
 "seo_title": "Van Santai: juego cozy de una camper van bajo la lluvia",
 "titulo": "Van Santai: tu refugio en camper van bajo la lluvia",
@@ -270,7 +376,7 @@ ARTICULOS = [
 },
 {
 "slug": "buscaminas-reglas-historia-trucos",
-"cat": "rompecabezas", "tendencia": 4, "juego": "minesweeper", "tint": "#2e7d32",
+"cat": "rompecabezas", "tendencia": 5, "juego": "minesweeper", "tint": "#2e7d32",
 "titulo": "Buscaminas: cómo leer los números y por qué llegó a todas las PC con Windows",
 "corto": "Buscaminas",
 "desc": "Aprende a jugar buscaminas: qué significan los números, cómo marcar minas y de dónde salió el juego que traían las computadoras con Windows.",
@@ -317,7 +423,7 @@ ARTICULOS = [
 },
 {
 "slug": "domino-reglas-mexico-historia",
-"cat": "juegos-de-mesa", "tendencia": 5, "juego": "dominoes", "tint": "#2e6b5e",
+"cat": "juegos-de-mesa", "tendencia": 6, "juego": "dominoes", "tint": "#2e6b5e",
 "titulo": "Dominó: reglas para jugar como en México, de las mulas al tranque",
 "corto": "Dominó",
 "desc": "Las reglas del dominó doble seis como se juega en México: cuántas fichas reparten, qué son las mulas, cuándo hay tranque y de dónde viene el juego.",
@@ -365,7 +471,7 @@ ARTICULOS = [
 },
 {
 "slug": "solitario-klondike-reglas-trucos",
-"cat": "cartas", "tendencia": 6, "juego": "solitaire", "tint": "#2f5d9e",
+"cat": "cartas", "tendencia": 7, "juego": "solitaire", "tint": "#2f5d9e",
 "titulo": "Solitario clásico: reglas del Klondike y el truco del becario de Microsoft",
 "corto": "Solitario",
 "desc": "Reglas del solitario Klondike, la diferencia entre robar 1 y robar 3 cartas, trucos para ganar más y la historia del solitario que venía en Windows.",
@@ -411,7 +517,7 @@ ARTICULOS = [
 },
 {
 "slug": "parchis-reglas-origen-pachisi",
-"cat": "juegos-de-mesa", "tendencia": 7, "juego": "parchis", "tint": "#3d6fb0",
+"cat": "juegos-de-mesa", "tendencia": 8, "juego": "parchis", "tint": "#3d6fb0",
 "titulo": "Parchís: reglas para comer, hacer barrera y llegar a la meta",
 "corto": "Parchís",
 "desc": "Cómo se juega al parchís: cuándo sale una ficha, cómo se come, qué es una barrera, qué pasa con tres seises seguidos y su origen en el pachisi de la India.",
@@ -465,7 +571,7 @@ ARTICULOS = [
 },
 {
 "slug": "gato-tres-en-linea-estrategia",
-"cat": "juegos-de-mesa", "tendencia": 8, "juego": "tic-tac-toe", "tint": "#1e5bd8",
+"cat": "juegos-de-mesa", "tendencia": 9, "juego": "tic-tac-toe", "tint": "#1e5bd8",
 "titulo": "El gato (tres en línea): cómo no perder nunca y su versión gigante",
 "corto": "Gato",
 "desc": "Estrategia para el juego del gato o tres en línea: por qué termina en empate si nadie se equivoca, cómo ganar y cómo es el gato gigante de 9 tableros.",
@@ -513,7 +619,7 @@ ARTICULOS = [
 },
 {
 "slug": "sudoku-reglas-trucos-historia",
-"cat": "rompecabezas", "tendencia": 9, "juego": "sudoku", "tint": "#0e6e6a",
+"cat": "rompecabezas", "tendencia": 10, "juego": "sudoku", "tint": "#0e6e6a",
 "titulo": "Sudoku: reglas, trucos para resolverlo y su viaje de Estados Unidos a Japón",
 "corto": "Sudoku",
 "desc": "Las reglas del sudoku, trucos para no atorarte y la historia de cómo un arquitecto de Indiana y un juez de Hong Kong lo hicieron famoso en todo el mundo.",
