@@ -46,7 +46,6 @@ ARTICULOS = [
 "antojo": "<b>¿Crees que no te van a trolear?</b> Juega Troll Levels gratis en JaJaGaming, al instante en el navegador y sin descargas.",
 "botones": [
     ("▶ Jugar Troll Levels", MAIN + "/es/juegos/troll-levels/"),
-    ("▶ Juegos de habilidad", MAIN + "/es/categoria/habilidad/"),
 ],
 "donde": "¿Dónde jugar Troll Levels gratis?",
 "jugar": [
