@@ -58,9 +58,14 @@ def chips(a):
     return c
 
 
+def img(a):
+    """Ruta de la portada: campo opcional 'imagen' (archivo propio en static/img) o la miniatura de JaJaGaming."""
+    return a.get("imagen") or f"/img/{a['juego']}.webp"
+
+
 def portada(a, cls="pic", lazy=True):
     lz = ' loading="lazy"' if lazy else ""
-    return (f'<span class="{cls} t-{a["juego"]}"><img src="/img/{a["juego"]}.webp" alt="{e(a["corto"])}" '
+    return (f'<span class="{cls} t-{a["juego"]}"><img src="{img(a)}" alt="{e(a["corto"])}" '
             f'width="512" height="512"{lz}></span>')
 
 
@@ -155,6 +160,8 @@ def build():
     shutil.copytree(ROOT / "static", OUT)
     # imágenes de JaJaGaming (sitio propio)
     for a in ARTICULOS:
+        if a.get("imagen"):
+            continue
         fetch(f"{MAIN}/assets/thumbs/{a['juego']}.webp", OUT / "img" / f"{a['juego']}.webp")
     fetch(f"{MAIN}/assets/brand/icon.svg", OUT / "img" / "jajagaming.svg")
     (OUT / "css" / "tints.css").write_text("".join(f".t-{a['juego']}{{--t:{a['tint']}}}\n" for a in ARTICULOS) +
@@ -233,14 +240,14 @@ def build():
 <section class="sec"><h2>Sigue leyendo</h2><div class="grid three">{"".join(card(x) for x in rel[:3])}</div></section>
 </article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titulo"], "description": a["desc"],
-               "image": SITE + f"/img/{a['juego']}.webp", "datePublished": fecha(a), "dateModified": fecha(a), "inLanguage": "es-MX",
+               "image": SITE + img(a), "datePublished": fecha(a), "dateModified": fecha(a), "inLanguage": "es-MX",
                "author": {"@type": "Organization", "name": f"Redacción {NOMBRE}", "url": SITE + "/nosotros/"}, "publisher": org,
                "mainEntityOfPage": SITE + f"/articulo/{a['slug']}/", "citation": [u for _, u in a["fuentes"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
                   {"@type": "ListItem", "position": 2, "name": CATNOMBRE[a["cat"]], "item": SITE + f"/categoria/{a['cat']}/"},
                   {"@type": "ListItem", "position": 3, "name": a["corto"], "item": SITE + f"/articulo/{a['slug']}/"}]}]
-        page(f"/articulo/{a['slug']}/", a.get("seo_title") or a["titulo"], a["desc"], body, "/articulos/", ld, og=f"/img/{a['juego']}.webp")
+        page(f"/articulo/{a['slug']}/", a.get("seo_title") or a["titulo"], a["desc"], body, "/articulos/", ld, og=img(a))
 
     idx = [{"t": a["titulo"], "k": a["corto"], "d": a["desc"], "c": CATNOMBRE[a["cat"]], "u": f"/articulo/{a['slug']}/",
             "x": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", a["cuerpo"]))[:1500]} for a in ARTICULOS]
